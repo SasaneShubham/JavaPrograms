@@ -1,0 +1,22 @@
+package Exceptions;
+
+public class Sample4 {
+
+	public static void main(String[] args) {
+		
+		int a=10;
+		int b=0;
+		
+		
+		
+		try {
+		System.out.println(a/b);
+	} 
+		catch(Exception e) {
+			
+			e.printStackTrace();
+			System.out.println("ArithmeticException handled");
+		}
+		System.out.println("Shubham");
+	}
+}
